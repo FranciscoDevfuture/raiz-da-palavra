@@ -937,7 +937,8 @@
     "data": "2026-11-29",
     "tema": "A ressurreição de Lázaro",
     "passagem": "João 11:1-44",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-11-29.html"
   },
   {
     "data": "2026-11-30",
