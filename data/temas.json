@@ -957,7 +957,8 @@
     "data": "2026-12-02",
     "tema": "A conversão de Paulo",
     "passagem": "Atos 9:1-19",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-02.html"
   },
   {
     "data": "2026-12-03",
