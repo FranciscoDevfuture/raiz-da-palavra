@@ -964,7 +964,8 @@
     "data": "2026-12-03",
     "tema": "Filipe e o eunuco etíope",
     "passagem": "Atos 8:26-40",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-03.html"
   },
   {
     "data": "2026-12-04",
