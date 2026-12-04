@@ -971,7 +971,8 @@
     "data": "2026-12-04",
     "tema": "Pedro liberto da prisão",
     "passagem": "Atos 12:1-11",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-04.html"
   },
   {
     "data": "2026-12-05",
