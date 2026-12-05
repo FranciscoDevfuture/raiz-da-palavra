@@ -978,7 +978,8 @@
     "data": "2026-12-05",
     "tema": "Paulo e Silas na prisão",
     "passagem": "Atos 16:25-34",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-05.html"
   },
   {
     "data": "2026-12-06",
