@@ -985,7 +985,8 @@
     "data": "2026-12-06",
     "tema": "Paulo em Atenas",
     "passagem": "Atos 17:22-31",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-06.html"
   },
   {
     "data": "2026-12-07",
