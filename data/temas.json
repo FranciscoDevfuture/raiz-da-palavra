@@ -1026,7 +1026,8 @@
     "data": "2026-12-12",
     "tema": "Vivo, mas já não eu",
     "passagem": "Gálatas 2:20",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-12.html"
   },
   {
     "data": "2026-12-13",
