@@ -1033,7 +1033,8 @@
     "data": "2026-12-13",
     "tema": "Salvos pela graça",
     "passagem": "Efésios 2:8-10",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-13.html"
   },
   {
     "data": "2026-12-14",
