@@ -1040,7 +1040,8 @@
     "data": "2026-12-14",
     "tema": "Um só corpo, um só Espírito",
     "passagem": "Efésios 4:1-6",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-14.html"
   },
   {
     "data": "2026-12-15",
