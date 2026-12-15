@@ -1047,7 +1047,8 @@
     "data": "2026-12-15",
     "tema": "O hino a Cristo",
     "passagem": "Filipenses 2:1-11",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-15.html"
   },
   {
     "data": "2026-12-16",
