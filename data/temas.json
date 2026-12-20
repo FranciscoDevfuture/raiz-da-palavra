@@ -1083,7 +1083,8 @@
     "data": "2026-12-20",
     "tema": "Aproximai-vos de Deus",
     "passagem": "Tiago 4:7-10",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-20.html"
   },
   {
     "data": "2026-12-21",
