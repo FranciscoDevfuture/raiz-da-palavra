@@ -1097,7 +1097,8 @@
     "data": "2026-12-22",
     "tema": "Porque um menino nos nasceu",
     "passagem": "Isaías 9:2-7",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-22.html"
   },
   {
     "data": "2026-12-23",
