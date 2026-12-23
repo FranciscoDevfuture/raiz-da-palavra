@@ -1104,7 +1104,8 @@
     "data": "2026-12-23",
     "tema": "A virgem conceberá",
     "passagem": "Isaías 7:14",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-23.html"
   },
   {
     "data": "2026-12-24",
