@@ -1111,7 +1111,8 @@
     "data": "2026-12-24",
     "tema": "O anúncio a Maria",
     "passagem": "Lucas 1:26-38",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-24.html"
   },
   {
     "data": "2026-12-25",
