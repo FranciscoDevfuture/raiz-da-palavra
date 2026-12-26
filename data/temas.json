@@ -1125,7 +1125,8 @@
     "data": "2026-12-26",
     "tema": "A visita dos magos",
     "passagem": "Mateus 2:1-12",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-26.html"
   },
   {
     "data": "2026-12-27",
