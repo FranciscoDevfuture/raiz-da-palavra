@@ -1132,7 +1132,8 @@
     "data": "2026-12-27",
     "tema": "José, filho de Davi, não temas",
     "passagem": "Mateus 1:18-25",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-27.html"
   },
   {
     "data": "2026-12-28",
