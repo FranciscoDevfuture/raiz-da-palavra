@@ -1139,7 +1139,8 @@
     "data": "2026-12-28",
     "tema": "Simeão recebe o Menino no templo",
     "passagem": "Lucas 2:25-35",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-28.html"
   },
   {
     "data": "2026-12-29",
