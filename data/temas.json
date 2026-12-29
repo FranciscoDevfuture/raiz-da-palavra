@@ -1146,7 +1146,8 @@
     "data": "2026-12-29",
     "tema": "O Verbo se fez carne",
     "passagem": "João 1:1-14",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-29.html"
   },
   {
     "data": "2026-12-30",
