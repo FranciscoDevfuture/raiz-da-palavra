@@ -1153,7 +1153,8 @@
     "data": "2026-12-30",
     "tema": "Revesti-vos de amor",
     "passagem": "Colossenses 3:12-17",
-    "gerado": false
+    "gerado": true,
+    "arquivo": "estudos/2026-12-30.html"
   },
   {
     "data": "2026-12-31",
